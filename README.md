@@ -4,7 +4,7 @@
 
 I am a B.Tech student at NIT Calicut and a Software Engineering Intern at Wingback Security, where I build AI security and LLM guardrail systems. I work mainly in Python, FastAPI and SQL, and build machine learning and computer vision pipelines with PyTorch, YOLO, OpenCV and scikit-learn.
 
-[Portfolio](https://portfolio-ankur-f5e0.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) · [LeetCode](https://leetcode.com/u/Ankur_rajput123/) · [Kaggle](https://www.kaggle.com/ankur2006)
+[Portfolio](https://portfolio-puce-nine-11.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) · [LeetCode](https://leetcode.com/u/Ankur_rajput123/) · [Kaggle](https://www.kaggle.com/ankur2006)
 
 ## Currently
 
@@ -40,4 +40,4 @@ I am a B.Tech student at NIT Calicut and a Software Engineering Intern at Wingba
 
 ## Contact
 
-The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) or through the contact section of my [portfolio](https://portfolio-ankur-f5e0.vercel.app).
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) or through the contact section of my [portfolio](https://portfolio-puce-nine-11.vercel.app/).

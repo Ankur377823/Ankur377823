@@ -2,14 +2,14 @@
 
 **Software Engineer** focused on backend systems, AI security and machine learning that runs in production.
 
-I am a B.Tech student at NIT Calicut and a Software Engineering Intern at Wingback Security, where I build AI security and LLM guardrail systems. I work mainly in Python, FastAPI and SQL, and build machine learning and computer vision pipelines with PyTorch, YOLO, OpenCV and scikit-learn.
+I am a B.Tech student at NIT Calicut. I completed a Software Engineering Internship at Wingback Security (May 2026 to July 2026), where I built AI security and LLM guardrail systems. I work mainly in Python, FastAPI and SQL, and build machine learning and computer vision pipelines with PyTorch, YOLO, OpenCV and scikit-learn.
 
 [Portfolio](https://portfolio-puce-nine-11.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) · [LeetCode](https://leetcode.com/u/Ankur_rajput123/) · [Kaggle](https://www.kaggle.com/ankur2006)
 
-## Currently
+## Experience and education
 
-- Software Engineering Intern (AI Security) at **Wingback Security**, working on threat detection for LLM traffic: PII, leaked credentials and prompt injection.
-- B.Tech at **National Institute of Technology Calicut**.
+- **Software Engineering Intern (AI Security), Wingback Security** (May 2026 to July 2026). Worked on threat detection for LLM traffic: PII, leaked credentials and prompt injection.
+- **B.Tech, National Institute of Technology Calicut** (current).
 
 ## Featured projects
 

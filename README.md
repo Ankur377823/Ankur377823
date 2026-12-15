@@ -1,43 +1,65 @@
-# Ankur Kumar Singh
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Ankur Kumar Singh. I build AI systems that run in production. 20 live users, 1,000+ applications sent, 5 LLM providers added, 800+ LeetCode problems solved.">
+</picture>
 
-**Software Engineer** focused on backend systems, AI security and machine learning that runs in production.
+Final-year B.Tech student at NIT Calicut. From June to November 2026 I was a software engineering intern at **Wingback**, an AI security platform, where I built a Databricks guardrail integration, added 5 LLM providers to the AI gateway and extended policy enforcement to 6 AI coding agents.
 
-I am a B.Tech student at NIT Calicut. I completed a Software Engineering Internship at Wingback Security (May 2026 to July 2026), where I built AI security and LLM guardrail systems. I work mainly in Python, FastAPI and SQL, and build machine learning and computer vision pipelines with PyTorch, YOLO, OpenCV and scikit-learn.
+**[Portfolio](https://portfolio-puce-nine-11.vercel.app/)** · **[Resume](https://portfolio-puce-nine-11.vercel.app/assets/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/ankur-singh0112/)** · **[Email](mailto:ankurrajput7050@gmail.com)**
 
-[Portfolio](https://portfolio-puce-nine-11.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) · [LeetCode](https://leetcode.com/u/Ankur_rajput123/) · [Kaggle](https://www.kaggle.com/ankur2006)
+## Job Bot: the one real people use
 
-## Experience and education
+It finds matching jobs, fills in the applications and emails recruiters the right resume. The code is private, but **[the app is live](https://20-219-138-38.sslip.io)**.
 
-- **Software Engineering Intern (AI Security), Wingback Security** (May 2026 to July 2026). Worked on threat detection for LLM traffic: PII, leaked credentials and prompt injection.
-- **B.Tech, National Institute of Technology Calicut** (current).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/job-bot-dark.svg">
+  <img src="assets/job-bot-light.svg" width="100%" alt="Job Bot architecture: a Chrome extension fills forms, a FastAPI server decides each step, with PostgreSQL, Gemini and the Gmail API behind it.">
+</picture>
 
-## Featured projects
+## Bugs production taught me
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **SmartRoad Audit** | AI road safety platform that segments a road, scores each segment for risk and builds an audit checklist, with a pothole scanner that runs a YOLO segmentation model in the browser. | React, FastAPI, PostgreSQL, YOLO, ONNX Runtime Web | [Code](https://github.com/Ankur377823/Smart-Road-Audit) · [Live](https://smart-road-audit-1.onrender.com/) |
-| **Botpress Red-Team Scanner** | Automated red-teaming for Botpress Cloud chatbots. Tests a live bot with prompt injection, jailbreak and PII-disclosure prompts and keeps an auditable scan history. | Python, FastAPI, SQLite, Pytest | [Code](https://github.com/Ankur377823/Botpress-Connector) · [Live](https://botpress-connector-29gl.onrender.com/) |
-| **ControlPlane AI** | Responsible AI governance and threat interception platform for LLM applications. | FastAPI, React, PostgreSQL, Docker | [Code](https://github.com/Ankur377823/ControlPlane-AI) · [Live](https://controlplane-ai-utso.onrender.com/) |
-| **Hybrid RAG Search** | Retrieval-augmented generation system with hybrid dense and BM25 retrieval, Reciprocal Rank Fusion, LLM reranking and cited answers. | Python, FastAPI, PostgreSQL | [Code](https://github.com/Ankur377823/hybrid-rag-search) |
-| **Medication Reconciliation Service** | Clinical API and web app that merge a patient's medication lists from several sources and flag dose, status and drug-interaction conflicts. | FastAPI, MongoDB, React, Pytest | [Code](https://github.com/Ankur377823/medication-reconciliation-service) · [Live](https://medication-reconciliation-service-1-y257.onrender.com/) |
-| **Car Price Prediction API** | Machine learning API that predicts used-car prices, with JWT auth, Redis caching and Prometheus and Grafana monitoring. | FastAPI, scikit-learn, Redis, Docker | [Code](https://github.com/Ankur377823/fastapi-Project) · [API docs](https://fastapi-project-lux4.onrender.com/docs) |
-| **Telco Churn Analysis** | End-to-end churn analysis on the IBM Telco dataset, from cleaning and hypothesis tests to calibrated models and a costed A/B test design. | Python, pandas, scikit-learn | [Code](https://github.com/Ankur377823/Telco-churn-analysis) |
+<details open>
+<summary><b>Every AI request failed after a routine rebuild</b></summary>
 
-## Skills
+**Cause:** the rebuild pulled in a new major version of the Gemini SDK, which used an API version where my model names didn't exist. My server's 500 then looked like a dropped connection to the extension, so it retried in a loop.
 
-| Area | Tools |
-|---|---|
-| Languages | Python, C++, Go, SQL |
-| Backend and web | FastAPI, React, Pydantic, SQLAlchemy, Pytest, Playwright |
-| AI and machine learning | PyTorch, TensorFlow, scikit-learn, YOLO (Ultralytics), OpenCV, ONNX Runtime, NumPy, pandas |
-| Databases | PostgreSQL, MongoDB, Redis, SQLite |
-| Cloud and DevOps | Docker, Kubernetes, Microsoft Azure, Prometheus, Grafana, Git, Linux |
+**Fix:** pinned the SDK and API version, added fallback between models, and made failures pause the job with a clear reason.
 
-## Highlights
+</details>
 
-- Flipkart GRiD 8.0 National Semifinalist
-- 800+ problems solved on LeetCode
+<details>
+<summary><b>A database file was overwritten by a network message</b></summary>
 
-## Contact
+**Cause:** threads shared one Gmail connection and closed it twice. The second close hit a file number the database was already using.
 
-The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/ankur-singh0112/) or through the contact section of my [portfolio](https://portfolio-puce-nine-11.vercel.app/).
+**Fix:** one connection per thread, plus automatic database repair and daily backups.
+
+</details>
+
+<details>
+<summary><b>The AI kept typing "Negotiable" into a number field</b></summary>
+
+**Cause:** the model never saw the field's type or the error message, so it repeated the rejected answer until the bot gave up.
+
+**Fix:** every form step now sends the field type, its limits and its error, so the model changes its answer.
+
+</details>
+
+## More things I've built
+
+| | What makes it interesting | |
+|:--|:--|:--|
+| **SmartRoad Audit** | Finds and grades potholes in the browser. Moving the model off the server cut memory from 500 MB to 90 MB. | [Live](https://smart-road-audit-1.onrender.com/)&nbsp;·&nbsp;[Code](https://github.com/Ankur377823/Smart-Road-Audit) |
+| **Hybrid RAG Search** | Answers from your documents, checks its own citations, and says "I don't know" when unsure. 71 tests. | [Code](https://github.com/Ankur377823/hybrid-rag-search) |
+| **ControlPlane AI** | Checks prompts and AI agent actions against policy before they go through. | [Live](https://controlplane-ai-utso.onrender.com/)&nbsp;·&nbsp;[Code](https://github.com/Ankur377823/ControlPlane-AI) |
+| **Botpress Red-Team Scanner** | Attacks live chatbots with injections and jailbreaks, then logs every result. | [Live](https://botpress-connector-29gl.onrender.com/)&nbsp;·&nbsp;[Code](https://github.com/Ankur377823/Botpress-Connector) |
+
+<sub>Live demos run on a free tier, so the first visit can take up to a minute to wake up.</sub>
+
+## Tools I reach for
+
+**Languages** Python, Go, SQL, C++<br>
+**Backend** FastAPI, gRPC, PostgreSQL, Redis, Docker, Azure<br>
+**AI** LLM integrations, RAG, agents, guardrails, PyTorch, YOLO
+
+Also: Flipkart GRiD 8.0 national semifinalist, and 2nd place at the Yuva Manthan hackathon.

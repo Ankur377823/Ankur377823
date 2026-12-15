@@ -1,0 +1,31 @@
+name: Daily progress
+
+on:
+  schedule:
+    - cron: "40 18 * * *" # 00:10 in India
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/progress.py", ".github/workflows/progress.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/progress.py out
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # The chart lives on its own branch, so main keeps a clean history.
+      - name: Publish to the progress branch
+        run: |
+          cd out
+          git init -q -b progress
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -qm "Update daily progress"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" progress

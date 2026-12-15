@@ -22,10 +22,10 @@
 
 ## Products
 
-<a href="https://20-219-138-38.sslip.io"><img src="assets/jobbot.webp" width="418" alt="Job Bot. Applies to jobs and emails recruiters every day. 1,000+ applications, 600+ recruiter emails."></a>
-<a href="https://github.com/Ankur377823/Smart-Road-Audit"><img src="assets/smartroad.webp" width="418" alt="SmartRoad Audit. Finds road risks and potholes from a phone. Server memory cut from 500 MB to 90 MB."></a>
-<a href="https://github.com/Ankur377823/ControlPlane-AI"><img src="assets/controlplane.webp" width="418" alt="ControlPlane AI. Checks AI agent actions before they run. 163 automated tests."></a>
-<a href="https://github.com/Ankur377823/medication-reconciliation-service"><img src="assets/medication.webp" width="418" alt="MedRec. Finds conflicts across patient medicine lists."></a>
+<a href="https://20-219-138-38.sslip.io"><img src="assets/jobbot.webp" width="408" alt="Job Bot. Applies to jobs and emails recruiters every day. 1,000+ applications, 600+ recruiter emails."></a>
+<a href="https://github.com/Ankur377823/Smart-Road-Audit"><img src="assets/smartroad.webp" width="408" alt="SmartRoad Audit. Finds road risks and potholes from a phone. Server memory cut from 500 MB to 90 MB."></a>
+<a href="https://github.com/Ankur377823/ControlPlane-AI"><img src="assets/controlplane.webp" width="408" alt="ControlPlane AI. Checks AI agent actions before they run. 163 automated tests."></a>
+<a href="https://github.com/Ankur377823/medication-reconciliation-service"><img src="assets/medication.webp" width="408" alt="MedRec. Finds conflicts across patient medicine lists."></a>
 
 **Open the live apps:** [Job Bot](https://20-219-138-38.sslip.io) · [SmartRoad](https://smart-road-audit-1.onrender.com/) · [ControlPlane](https://controlplane-ai-utso.onrender.com/) · [MedRec](https://medication-reconciliation-service-1-y257.onrender.com/) · [Escalation Check](https://rideops-escalation-check.vercel.app) · [Botpress Scanner](https://botpress-connector-29gl.onrender.com/)<br>
 <sub>Some run on a free tier, so the first visit can take up to a minute.</sub>
@@ -212,8 +212,8 @@ Click a project to see the problem, the approach and the result.
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/progress-phone.svg"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/progress.svg" width="100%" alt="My GitHub contributions per week over the last six months"></picture>
 
-<a href="https://github.com/Ankur377823"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/year.svg" width="418" alt="My GitHub totals for the last 12 months"></a>
-<a href="https://github.com/Ankur377823?tab=repositories"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/languages.svg" width="418" alt="Top languages in my public repositories"></a>
+<a href="https://github.com/Ankur377823"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/year.svg" width="408" alt="My GitHub totals for the last 12 months"></a>
+<a href="https://github.com/Ankur377823?tab=repositories"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/languages.svg" width="408" alt="Top languages in my public repositories"></a>
 
 <sub>Drawn from public GitHub data by [a script in this repository](scripts/progress.py), updated every day.</sub>
 

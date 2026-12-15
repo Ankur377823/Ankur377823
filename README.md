@@ -59,7 +59,7 @@ Click a card to see the code.
 <a href="https://github.com/Ankur377823/ControlPlane-AI"><img src="assets/controlplane.svg" width="418" alt="ControlPlane AI. Checks what AI agents do before they do it. 163 tests."></a>
 <a href="https://github.com/Ankur377823/hybrid-rag-search"><img src="assets/rag.svg" width="418" alt="Hybrid RAG Search. Answers from your documents, with proof. 71 tests, 83 percent coverage."></a>
 <a href="https://github.com/Ankur377823/Botpress-Connector"><img src="assets/botpress.svg" width="418" alt="Botpress Red-Team Scanner. Attacks live chatbots to find weak spots."></a>
-<a href="https://github.com/Ankur377823/HCL_Hackathon"><img src="assets/tickets.svg" width="418" alt="IT Ticket Assistant. Suggests fixes only when past tickets prove it. A team project for the HCLTech hackathon."></a>
+<a href="https://github.com/Ankur377823/it-ticket-assistant"><img src="assets/tickets.svg" width="418" alt="IT Ticket Assistant. Suggests fixes only when past tickets prove it. A team project for the HCLTech hackathon."></a>
 <a href="https://github.com/Ankur377823/Telco-churn-analysis"><img src="assets/churn.svg" width="418" alt="Telco Churn Analysis. 30.5 percent of revenue lost to churn. 18 models compared, test AUC 0.853."></a>
 
 **Try them live:** [SmartRoad Audit](https://smart-road-audit-1.onrender.com/) · [ControlPlane AI](https://controlplane-ai-utso.onrender.com/) · [Botpress Scanner](https://botpress-connector-29gl.onrender.com/)<br>

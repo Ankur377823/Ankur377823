@@ -212,8 +212,8 @@ Click a project to see the problem, the approach and the result.
 
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/progress-phone.svg"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/progress.svg" width="100%" alt="My GitHub contributions per week over the last six months"></picture>
 
-<img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/year.svg" width="418" alt="My GitHub totals for the last 12 months">
-<img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/languages.svg" width="418" alt="Top languages in my public repositories">
+<a href="https://github.com/Ankur377823"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/year.svg" width="418" alt="My GitHub totals for the last 12 months"></a>
+<a href="https://github.com/Ankur377823?tab=repositories"><img src="https://raw.githubusercontent.com/Ankur377823/Ankur377823/progress/languages.svg" width="418" alt="Top languages in my public repositories"></a>
 
 <sub>Drawn from public GitHub data by [a script in this repository](scripts/progress.py), updated every day.</sub>
 
